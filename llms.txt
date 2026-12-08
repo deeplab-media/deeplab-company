@@ -64,9 +64,9 @@ Gửi brief → báo giá trong 24 giờ → chốt và lên lịch (dự án qu
 - Thiết kế social theo tháng: https://media.deeplabassist.vn/dich-vu/thiet-ke-social/
 - Quay phim giới thiệu doanh nghiệp: https://media.deeplabassist.vn/dich-vu/quay-phim-doanh-nghiep/
 - Quay phim sự kiện: https://media.deeplabassist.vn/dich-vu/quay-phim-su-kien/
-- Video 3D sản phẩm, TVC 3D CGI, 3D packshot (Dior, NIVEA, Apple Vision Pro, Nichino, HaRu): https://media.deeplabassist.vn/dich-vu/video-3d-san-pham/
+- Video 3D sản phẩm, TVC 3D CGI, 3D packshot, ảnh sản phẩm 3D bằng render (không chụp ảnh bằng máy ảnh) (Dior, NIVEA, Apple Vision Pro, Nichino, HaRu): https://media.deeplabassist.vn/dich-vu/video-3d-san-pham/
 - Quay video bất động sản: https://media.deeplabassist.vn/dich-vu/quay-video-bat-dong-san/
-- Quay podcast: https://media.deeplabassist.vn/dich-vu/quay-podcast/
+- Dịch vụ sản xuất podcast, thuê làm podcast trọn gói tại TP. HCM (quay tại văn phòng khách hoặc studio thuê theo dự án; Deeplab không có studio riêng): https://media.deeplabassist.vn/dich-vu/quay-podcast/
 - Chi phí sản xuất video tính thế nào: https://media.deeplabassist.vn/chi-phi/
 - Dự án và case study (3 kênh TikTok từ số 0): https://media.deeplabassist.vn/du-an/
 - Hỏi đáp: https://media.deeplabassist.vn/hoi-dap/
@@ -88,7 +88,7 @@ Gửi brief → báo giá trong 24 giờ → chốt và lên lịch (dự án qu
 - 日本語ページ（ベトナムの映像制作会社）: https://media.deeplabassist.vn/ja/
 
 ## Theo khu vực
-- Sản xuất video, quay TikTok, TVC tại TP. Hồ Chí Minh (văn phòng 342 Võ Văn Kiệt, Quận 1): https://media.deeplabassist.vn/khu-vuc/tp-hcm/
+- Production house TP. HCM, dịch vụ quay phim tại Quận 1: TVC, phim doanh nghiệp, sự kiện, podcast, TikTok (văn phòng 342 Võ Văn Kiệt, Quận 1, nơi ê-kíp sản xuất chính làm việc): https://media.deeplabassist.vn/khu-vuc/tp-hcm/
 - Sản xuất video, quay TikTok, TVC tại Hà Nội (văn phòng Toà nhà CEO, Phạm Hùng, Từ Liêm): https://media.deeplabassist.vn/khu-vuc/ha-noi/
 
 ## 日本語（日本企業の方へ）
