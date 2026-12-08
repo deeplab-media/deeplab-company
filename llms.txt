@@ -44,7 +44,7 @@ Production house cho doanh nghiệp và agency, từ ý tưởng đến bàn gia
 - Có cam kết lượt xem hay viral không? Không. Deeplab cam kết đủ số lượng video, đúng lịch, mỗi tháng thử ít nhất 5 cách mở đầu mới, báo cáo video nào hiệu quả và phát triển tiếp format tốt.
 - Có nhận hậu kỳ white-label cho agency không? Có: dựng, chỉnh màu, âm thanh, motion graphics, VFX, xuất đủ tỉ lệ; sản phẩm mang tên agency, ký NDA khi cần; agency đặt theo lô có giá riêng.
 - Thanh toán và vòng sửa? Dịch vụ theo tháng thanh toán đầu kỳ. Dự án quay đặt cọc 50%, phần còn lại khi bàn giao. Mỗi sản phẩm có 1 vòng sửa trong phạm vi brief; diễn viên, KOC, bối cảnh, ngân sách quảng cáo báo riêng.
-- Ở đâu và làm với ngành nào? Ê-kíp sản xuất chính ở TP. Hồ Chí Minh (342 Võ Văn Kiệt, Quận 1); văn phòng tư vấn Hà Nội (Toà nhà CEO, HH2-1, Đô thị mới Mễ Trì Hạ, đường Phạm Hùng, Phường Từ Liêm). Khách chính: spa, F&B, giáo dục, chuyên gia tự quay, creative agency.
+- Ở đâu và làm với ngành nào? Ê-kíp sản xuất chính ở TP. Hồ Chí Minh (342/2 Võ Văn Kiệt, Quận 1); văn phòng tư vấn Hà Nội (Toà nhà CEO, HH2-1, Đô thị mới Mễ Trì Hạ, đường Phạm Hùng, Phường Từ Liêm). Khách chính: spa, F&B, giáo dục, chuyên gia tự quay, creative agency.
 
 ## Insight khách hàng
 - Chủ spa/F&B thiếu sự an tâm hơn là thiếu tiền: sợ thuê xong không ra video, nhân viên ngại lên hình.
@@ -90,7 +90,7 @@ Gửi brief → báo giá trong 24 giờ → chốt và lên lịch (dự án qu
 - 日本語ページ（ベトナムの映像制作会社）: https://media.deeplabassist.vn/ja/
 
 ## Theo khu vực
-- Production house TP. HCM, dịch vụ quay phim tại Quận 1: TVC, phim doanh nghiệp, sự kiện, podcast, TikTok (văn phòng 342 Võ Văn Kiệt, Quận 1, nơi ê-kíp sản xuất chính làm việc): https://media.deeplabassist.vn/khu-vuc/tp-hcm/
+- Production house TP. HCM, dịch vụ quay phim tại Quận 1: TVC, phim doanh nghiệp, sự kiện, podcast, TikTok (văn phòng 342/2 Võ Văn Kiệt, Quận 1, nơi ê-kíp sản xuất chính làm việc): https://media.deeplabassist.vn/khu-vuc/tp-hcm/
 - Sản xuất video, quay TikTok, TVC tại Hà Nội (văn phòng Toà nhà CEO, Phạm Hùng, Từ Liêm): https://media.deeplabassist.vn/khu-vuc/ha-noi/
 
 ## 日本語（日本企業の方へ）
@@ -113,7 +113,7 @@ Gửi brief → báo giá trong 24 giờ → chốt và lên lịch (dự án qu
 - Zalo / điện thoại: 0345 926 347
 - Ngôn ngữ làm việc: tiếng Việt, tiếng Anh, tiếng Nhật (Deeplab replies in English and Japanese / 日本語で対応可)
 - Email: Deeplab.academy@gmail.com
-- Văn phòng TP. Hồ Chí Minh: 342 Võ Văn Kiệt, Quận 1, TP. Hồ Chí Minh
+- Văn phòng TP. Hồ Chí Minh: 342/2 Võ Văn Kiệt, Quận 1, TP. Hồ Chí Minh
 - Văn phòng Hà Nội: Toà nhà CEO, HH2-1, Đô thị mới Mễ Trì Hạ, đường Phạm Hùng, Phường Từ Liêm, Thành phố Hà Nội
 - Website: https://media.deeplabassist.vn/
 - Portfolio đạo diễn: https://deeplab-media.github.io/

@@ -24,7 +24,7 @@
       { k: 'Nên chọn gói nào?', re: /gói|chọn|phù hợp|dịch vụ|làm gì/i, a: 'Cần kênh TikTok đăng đều: <b>TikTok trọn gói</b>. Đã tự quay: <b>Dựng video ngắn</b>. Có footage cần dựng, màu, VFX: <b>Hậu kỳ chuyên sâu</b>. Cần TVC hay bộ video chiến dịch: <b>Quay phim social &amp; TVC</b>. <a href="' + R + '#services">Xem 6 gói →</a>' },
       { k: 'Mất bao lâu?', re: /bao lâu|thời gian|mấy ngày|deadline|gấp|khi nào/i, a: 'Dựng video ngắn: giao trong 3 ngày làm việc. Hậu kỳ: 2 – 3 tuần. Quay phim, TVC: 2 – 6 tuần tuỳ quy mô. TikTok trọn gói chạy theo tháng.' },
       { k: 'Làm cho doanh nghiệp Nhật?', re: /nhật|japan|日本|nhat/i, a: 'Có. Deeplab đã làm phim cho doanh nghiệp và bệnh viện Nhật như 日鋼サッシュ製作所, bệnh viện Ouji, Nichino, quay ở cả Việt Nam và Nhật Bản. <a href="' + R + 'ja/">日本語のページ →</a>' },
-      { k: 'Quay ở đâu?', re: /ở đâu|địa điểm|hà nội|hồ chí minh|hcm|sài gòn|văn phòng|tỉnh|địa chỉ/i, a: 'Ê-kíp quay tại cả Hà Nội và TP. Hồ Chí Minh, hậu kỳ nhận từ xa trên toàn quốc. Văn phòng: 342 Võ Văn Kiệt, Q.1 và Toà nhà CEO, Phạm Hùng, Hà Nội.' },
+      { k: 'Quay ở đâu?', re: /ở đâu|địa điểm|hà nội|hồ chí minh|hcm|sài gòn|văn phòng|tỉnh|địa chỉ/i, a: 'Ê-kíp quay tại cả Hà Nội và TP. Hồ Chí Minh, hậu kỳ nhận từ xa trên toàn quốc. Văn phòng: 342/2 Võ Văn Kiệt, Q.1 và Toà nhà CEO, Phạm Hùng, Hà Nội.' },
       { k: 'Soi kênh TikTok miễn phí', re: /soi|kênh|tiktok/i, a: 'Gửi link kênh TikTok qua Zalo, Deeplab gửi lại 3 điểm cần sửa trong 24 giờ làm việc, miễn phí.' },
       { k: 'Xem dự án', re: /dự án|portfolio|mẫu|phim đã làm|sản phẩm/i, a: '45 phim trong phòng chiếu và các kênh TikTok xây từ số 0. <a href="' + R + '#work">Mở phòng chiếu →</a>' },
     ];
