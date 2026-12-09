@@ -312,6 +312,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://media.deeplabassist.vn/kien-thuc/cach-chon-cong-ty-quay-video-bat-dong-san/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://media.deeplabassist.vn/nganh/</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
@@ -353,6 +358,11 @@
   </url>
   <url>
     <loc>https://media.deeplabassist.vn/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://media.deeplabassist.vn/en/real-estate-video/</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
