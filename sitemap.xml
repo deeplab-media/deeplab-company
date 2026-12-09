@@ -177,6 +177,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://media.deeplabassist.vn/dich-vu/video-thuoc-bao-ve-thuc-vat/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://media.deeplabassist.vn/dich-vu/video-phan-bon/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://media.deeplabassist.vn/dich-vu/quay-hoi-thao-dau-bo/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://media.deeplabassist.vn/chi-phi/</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
@@ -397,6 +412,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://media.deeplabassist.vn/kien-thuc/quy-dinh-quang-cao-thuoc-bao-ve-thuc-vat-phan-bon/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://media.deeplabassist.vn/nganh/</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
@@ -428,6 +448,11 @@
   </url>
   <url>
     <loc>https://media.deeplabassist.vn/nganh/giao-duc-tuyen-sinh/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://media.deeplabassist.vn/nganh/nong-nghiep/</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
