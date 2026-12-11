@@ -13,12 +13,12 @@
   </url>
   <url>
     <loc>https://media.deeplabassist.vn/dich-vu/tiktok-tron-goi/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://media.deeplabassist.vn/dich-vu/dung-video-ngan/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -48,7 +48,7 @@
   </url>
   <url>
     <loc>https://media.deeplabassist.vn/dich-vu/quay-phim-su-kien/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -63,7 +63,7 @@
   </url>
   <url>
     <loc>https://media.deeplabassist.vn/dich-vu/quay-podcast/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -238,6 +238,16 @@
   </url>
   <url>
     <loc>https://media.deeplabassist.vn/dich-vu/quay-video-khach-san-du-lich/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://media.deeplabassist.vn/dich-vu/video-tong-ket-ky-niem-cong-ty/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://media.deeplabassist.vn/dich-vu/quay-talkshow/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
@@ -498,6 +508,16 @@
   </url>
   <url>
     <loc>https://media.deeplabassist.vn/kien-thuc/kich-ban-video-gioi-thieu-cong-ty/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://media.deeplabassist.vn/kien-thuc/kich-ban-video-tong-ket-cuoi-nam-ky-niem-cong-ty/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://media.deeplabassist.vn/kien-thuc/gia-edit-video/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
   </url>
