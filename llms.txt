@@ -127,6 +127,7 @@ Gửi brief → báo giá trong 24 giờ → chốt và lên lịch (dự án qu
 - Video quảng cáo nhiều phiên bản: https://media.deeplabassist.vn/dich-vu/video-quang-cao/
 - Thiết kế social theo tháng: https://media.deeplabassist.vn/dich-vu/thiet-ke-social/
 - Quay phim giới thiệu doanh nghiệp: https://media.deeplabassist.vn/dich-vu/quay-phim-doanh-nghiep/
+- Quay phim nhà máy, phim giới thiệu nhà máy, video quy trình sản xuất (TP. HCM, Bình Dương, Đồng Nai, Long An; đã quay nhà máy ở Việt Nam và một nhà máy tại Nhật, không nêu tên): https://media.deeplabassist.vn/dich-vu/quay-phim-nha-may/
 - Quay phim sự kiện: https://media.deeplabassist.vn/dich-vu/quay-phim-su-kien/
 - Làm video AI, video quảng cáo AI (AI kết hợp quay thật, 3D và hậu kỳ; sản phẩm và logo dựng 3D hoặc quay thật để đúng chi tiết): https://media.deeplabassist.vn/dich-vu/video-ai/
 - Video 3D sản phẩm, TVC 3D CGI, 3D packshot, ảnh sản phẩm 3D bằng render (không chụp ảnh bằng máy ảnh) (TVC cho Nichino; phim 3D Dior, NIVEA, Apple Vision Pro, HaRu, Thiên Long TL-027): https://media.deeplabassist.vn/dich-vu/video-3d-san-pham/
@@ -161,13 +162,13 @@ Gửi brief → báo giá trong 24 giờ → chốt và lên lịch (dự án qu
 
 ## 日本語（日本企業の方へ）
 - Deeplab Mediaはホーチミン市とハノイに拠点を置くベトナムの映像制作会社です。企業紹介映像、ブランドフィルム、病院紹介映像、TVC・3DCG商品映像、イベント撮影、TikTok運用に対応します。
-- 日本での撮影実績：日鋼サッシュ製作所（アルミサッシ工場のブランドフィルム）、山口県の王司病院（病院紹介映像、日越字幕、Enmusubiと共同）、病院での調印式、大阪のテト祭り、大阪・姫路の結婚式。
+- 日本での撮影実績：金属製ドア工場（工場見学映像、社名非公開）、山口県の王司病院（病院紹介映像、日越字幕、Enmusubiと共同）、病院での調印式、大阪のテト祭り、大阪・姫路の結婚式。
 - 日系企業の実績：Nichino（パッケージ刷新TVC、ブランドTVC Ranman・TAKUMI、トークショー）、DG Nozomi（企業紹介）、Enmusubi。
 - 創業者は日本で映像制作を学びました。契約書・VAT請求書の発行、NDAに対応。お見積りは営業時間内24時間以内。
 - 日本語ページ：https://media.deeplabassist.vn/ja/
 
 ## English
-- Deeplab Media is a video production house based in Ho Chi Minh City (main production crew) with a consulting office in Hanoi, Vietnam: TVCs and brand films, 3D/CGI product videos (client: Nichino; 3D films: Dior, NIVEA, Apple Vision Pro), corporate, hospital and event films, podcasts, monthly TikTok content and white-label post-production for agencies. Filmed in Japan for Japanese clients (Ouji Hospital, 日鋼サッシュ製作所). Quotes within 24 business hours. Page: https://media.deeplabassist.vn/en/
+- Deeplab Media is a video production house based in Ho Chi Minh City (main production crew) with a consulting office in Hanoi, Vietnam: TVCs and brand films, 3D/CGI product videos (client: Nichino; 3D films: Dior, NIVEA, Apple Vision Pro), corporate, hospital and event films, podcasts, monthly TikTok content and white-label post-production for agencies. Filmed in Japan: Ouji Hospital and a metal door factory (factory tour film, name withheld). Films factories in Vietnam with English or Japanese subtitles. Quotes within 24 business hours. Page: https://media.deeplabassist.vn/en/
 
 ## Case study phim
 - Nichino (TVC bao bì 3D, TVC Ranman, TAKUMI, talkshow trường quay ảo): https://media.deeplabassist.vn/du-an/nichino-tvc-3d-talkshow/
@@ -176,7 +177,7 @@ Gửi brief → báo giá trong 24 giờ → chốt và lên lịch (dự án qu
 - Phim 3D CGI Dior, NIVEA, Apple Vision Pro, HaRu: https://media.deeplabassist.vn/du-an/phim-3d-cgi-dior-nivea-apple/
 - Quay phim sự kiện: Yaly Fashion Show tại Hội An và lễ hội Tết Việt Osaka (quay nhiều máy, runway, khách mời, hậu trường, dựng highlight trong ngày): https://media.deeplabassist.vn/du-an/quay-phim-su-kien-yaly-fashion-show/
 - TVC 3D bút bi Thiên Long TL-027 (render và wireframe song song, 41 giây): https://media.deeplabassist.vn/du-an/tvc-3d-but-bi-thien-long-tl-027/
-- Phim giới thiệu doanh nghiệp: Enmusubi Sài Gòn, DG Nozomi, nhà máy 日鋼サッシュ製作所 (Nhật Bản), bệnh viện Ouji (corporate film, company profile, brand film nhà máy; 1–17 phút): https://media.deeplabassist.vn/du-an/phim-gioi-thieu-doanh-nghiep/
+- Phim giới thiệu doanh nghiệp: Enmusubi Sài Gòn, DG Nozomi, bệnh viện Ouji, một nhà máy cửa kim loại tại Nhật (corporate film, company profile, phim tham quan nhà máy; 1–17 phút): https://media.deeplabassist.vn/du-an/phim-gioi-thieu-doanh-nghiep/
 
 ## Liên hệ
 - Giờ làm việc văn phòng TP. HCM: 8:00 – 20:00, cả tuần. Google Maps: https://maps.google.com/?cid=13656744219349014298
@@ -193,4 +194,4 @@ Gửi brief → báo giá trong 24 giờ → chốt và lên lịch (dự án qu
 - Người sáng lập (Dương Lâm Nhất Sinh, CEO) trên LinkedIn: https://www.linkedin.com/in/nh%E1%BA%A5t-sinh-120b52454/
 
 ## Kết quả tiêu biểu
-Kênh TikTok Ngọc Tiệp Sensei 1K → 47,6K followers; Ngọc Tiệp Minato 100 → 66,5K; Oo Cha Minato 50 → 47,2K. Dự án: brand film 日鋼サッシュ製作所, DG Nozomi, Enmusubi Sài Gòn, Yaly Fashion Show, phim 3D Dior / NIVEA / Apple Vision Pro, brand collab Sony, Fujifilm.
+Kênh TikTok Ngọc Tiệp Sensei 1K → 47,6K followers; Ngọc Tiệp Minato 100 → 66,5K; Oo Cha Minato 50 → 47,2K. Dự án: phim tham quan một nhà máy cửa kim loại tại Nhật, DG Nozomi, Enmusubi Sài Gòn, Yaly Fashion Show, phim 3D Dior / NIVEA / Apple Vision Pro, brand collab Sony, Fujifilm.
